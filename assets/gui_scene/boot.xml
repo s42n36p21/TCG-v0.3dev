@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <div class="stretch center html ">
+        <div class="">
+        <text class="title" text="The cells game">
+        </text>
+  <text class="" text=" Loading..."></text>
+        </div>
+
+        <div class="">
+
+        <text text=' '></text>
+            Сцены
+            <progress class="stretch" value="0.8"></progress>
+       
+            Логика
+            <progress class="stretch" value="0.5"></progress>
+        
+            Ресурсы
+            <progress class="stretch" value="0.3"></progress>
+        </div>
+    </div>
+</root>

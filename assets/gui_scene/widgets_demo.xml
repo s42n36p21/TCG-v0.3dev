@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <div class="menu grid">
+        <panel class="between row center">
+            Panel
+            <panel size='1fr 1fr'/>
+        </panel>
+        <panel class="between row center">
+            Text
+            <text text="Lorem"/>
+        </panel>
+        <panel class="between row center">
+            Button
+            <button class="lime" text="Click"/>
+        </panel>
+        <panel class="between row center">
+            Range
+            <slider value="0.3"/>
+        </panel>
+        <panel class=" between row center">
+            CheckBox
+            <check value="1"/>
+        </panel>
+        <panel class=" between row center">
+            Entry
+            <ctrl value="lorem"/>
+        </panel>
+    </div>
+</root>

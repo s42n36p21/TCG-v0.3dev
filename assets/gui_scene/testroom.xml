@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <!-- <div class="menu grid">
+        <panel class="stretch between row center">
+            Panel очень очень много текста что не помещаеться и пришлось перенести но нет теперь бага с переносом
+            <panel size='1fr 1fr'/>
+        </panel>
+        <panel class="stretch between row center">
+            Text
+            <text text="Lorem"/>
+        </panel>
+        <panel class="stretch between row center">
+            Button
+            <button class="lime" text="Click"/>
+        </panel>
+        <panel class="stretch between row center">
+            Range
+            <slider value="0.3"/>
+        </panel>
+        <panel class="stretch between row center">
+            CheckBox
+            <check value="1"/>
+        </panel>
+        <panel class="stretch between row center">
+            Entry
+            <ctrl value="lorem"/>
+        </panel>
+    </div> -->
+    <!-- <panel class="">
+        <div class="stretch between row center">
+            RED
+            <slider value="0.5" id="r" width="200px"/>
+        </div>
+        <div class="stretch between row center ">
+            GREEN
+            <slider value="0.5" id="g" width="200px"/>
+        </div>
+        <div class="stretch between row center">
+            BLUE
+            <slider value="0.5" id="b" width="200px"/>
+        </div>
+    </panel> -->
+    <html class="html">
+        <!-- <panel id="dialog" class="gx">
+            Добро пожаловать в удивительный мир The Сells Game
+            <text text=""/>
+        </panel>
+        <div class="je row gx">
+            <button id="cancel" text="Назад"/>
+            <button id="next" text="Далее"/>
+        </div> -->
+
+<html class="html">
+        <div class="history-table" id="history">
+            <!-- N
+            <div class="history-table-column">
+                <button class="history-table-cell" text="::"/>
+
+                <button class="history-table-cell" text="1."/>
+                <button class="history-table-cell" text="2."/>
+                <button class="history-table-cell" text="3."/>
+
+            </div> -->
+            <!-- 1 -->
+            <!-- <div class="history-table-column">
+                <button class="history-table-cell" text="Петя"/>
+
+                <button class="history-table-cell" text="1-1"/>
+                <button class="history-table-cell" text="3-3"/>
+                <button class="history-table-cell" text="1-1"/>
+
+
+            </div> -->
+            <!-- 2 -->
+            <!-- <div class="history-table-column">
+                <button class="history-table-cell" text="Ваня"/>
+
+                <button class="history-table-cell" text="1-3"/>
+                <button class="history-table-cell" text="1-2"/>
+                <button class="history-table-cell" text="..."/>
+
+                
+            </div>-->
+        </div> 
+    </html>
+
+    </html>
+    <div class="row gx center">
+        <button class='rect center' id="hit" text="+1"/>
+        <button class='rect center' id="drain" text="-1"/>
+        <button class='rect center' id="shift" text=">>"/>
+    </div>
+
+    <html class="list ae jc html">
+        <div class="score-board">
+            <panel class="sb-title">
+                title
+            </panel>
+            <panel class="sb-string">
+                <text text="Петя"></text>
+                <text text="36"></text>
+            </panel>
+            <panel class="sb-string">
+                <text text="Ваня"></text>
+                <text text="25"></text>
+            </panel>
+            <panel class="sb-string">
+                <text text="Толя"></text>
+                <text text="17"></text>
+            </panel>
+        </div>
+    </html>
+    
+    
+
+</root>

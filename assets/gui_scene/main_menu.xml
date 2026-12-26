@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <!-- <panel class="debug menu list" width="40%"/> -->
+    <div class="menu list" width="33.3%">
+        <text text='The Сells game' class="title" />
+        <button text="Играть" class="lime big_pad"  max_width="400px" />
+        <button text="Настройки" class="blue big_pad"  max_width="400px" />
+        <button text="Информация" class="yellow big_pad" max_width="400px" />
+        <button text="Выйти" class="red big_pad" />
+    </div>
+    <div class="list" duraction="column-reverse">
+        <text text="v0.3.1dev" class="version"/>
+    </div>
+</root>

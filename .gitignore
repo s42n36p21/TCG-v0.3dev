@@ -1,0 +1,22 @@
+# pycache
+__pycache__
+.pycache
+
+# bat files
+run.bat
+start_server.bat
+bootstrap-5.3.8
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+*.code-workspace
+
+# API Keys
+*.env
+
+# Databases
+db.*
